@@ -144,6 +144,7 @@ html.s1-done .mkt .pre-s1{display:none!important}
 .mkt .band-lhf{background:radial-gradient(circle at 90% 10%,rgba(26,221,140,.30),transparent 45%),#06100D;color:#F2F7F5}
 .mkt .band-lhf .muted{color:#C5D3CE}
 .mkt .badges{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.mkt .badges a{display:inline-flex;line-height:0;text-decoration:none}
 .mkt .badges a img,.mkt .badges .badge-static img{height:52px;width:auto}
 .mkt .badge-static{display:inline-flex;cursor:default}
 .mkt .badge-note{font-size:13px;color:var(--ink-3)}

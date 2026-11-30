@@ -3,9 +3,8 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { ReactNode, useEffect, useRef, useState } from "react";
+import { APP_STORE_URL, PLAY_STORE_URL, preferredStoreUrl } from "@/lib/site-config";
 
-const PLAY_STORE =
-  "https://play.google.com/store/apps/details?id=com.indura.mobile";
 const WHATSAPP_CHAT =
   "https://wa.me/2349133293575?text=Hello%20Indura%20Health%2C%20I%27d%20like%20to%20know%20more.";
 const LHF_COMMUNITY = "https://chat.whatsapp.com/Lsjqoob7vUrCs8COdwmu0d";
@@ -79,6 +78,19 @@ export function MarketingShell({ children }: { children: ReactNode }) {
       document.removeEventListener("keydown", onKey);
     };
   }, []);
+
+  useEffect(() => {
+    function pointGetAppLinks() {
+      const url = preferredStoreUrl(navigator.userAgent);
+      document.querySelectorAll<HTMLAnchorElement>("a[data-get-app]").forEach((anchor) => {
+        anchor.href = url;
+      });
+    }
+
+    pointGetAppLinks();
+    document.addEventListener("pointerdown", pointGetAppLinks, true);
+    return () => document.removeEventListener("pointerdown", pointGetAppLinks, true);
+  }, [pathname]);
 
   useEffect(() => {
     const main = document.getElementById("marketing-main");
@@ -395,7 +407,8 @@ export function MarketingShell({ children }: { children: ReactNode }) {
               <li className="menu-cta">
                 <a
                   className="btn btn-primary"
-                  href={PLAY_STORE}
+                  data-get-app
+                  href={PLAY_STORE_URL}
                   target="_blank"
                   rel="noopener"
                 >
@@ -413,7 +426,13 @@ export function MarketingShell({ children }: { children: ReactNode }) {
               >
                 {dark ? <SunIcon /> : <MoonIcon />}
               </button>
-              <a className="btn btn-primary" href={PLAY_STORE} target="_blank" rel="noopener">
+              <a
+                className="btn btn-primary"
+                data-get-app
+                href={PLAY_STORE_URL}
+                target="_blank"
+                rel="noopener"
+              >
                 Get the app
               </a>
               <button
@@ -478,20 +497,20 @@ export function MarketingShell({ children }: { children: ReactNode }) {
                 The financial operating system for healthcare in Africa.
               </p>
               <div className="badges">
-                <a href={PLAY_STORE} target="_blank" rel="noopener">
+                <a href={PLAY_STORE_URL} target="_blank" rel="noopener">
                   <img
                     src="/images/img-10-8828c7c1.png"
                     alt="Get it on Google Play"
                     style={{ height: 42 }}
                   />
                 </a>
-                <span className="badge-static">
+                <a href={APP_STORE_URL} target="_blank" rel="noopener">
                   <img
                     src="/images/img-11-96a1450d.png"
-                    alt="Available on the App Store"
+                    alt="Download on the App Store"
                     style={{ height: 42 }}
                   />
-                </span>
+                </a>
               </div>
             </div>
             <div>

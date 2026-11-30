@@ -5,6 +5,19 @@ import {
 
 export const WAITLIST_FORM_URL = "https://forms.gle/jZpee78KBPccwMBp6";
 
+export const PLAY_STORE_URL =
+  "https://play.google.com/store/apps/details?id=com.indura.mobile";
+
+export const APP_STORE_URL =
+  "https://apps.apple.com/ng/app/indura-health/id6807043310";
+
+export function preferredStoreUrl(userAgent = ""): string {
+  if (/iPad|iPhone|iPod|Macintosh|Mac OS X/i.test(userAgent)) {
+    return APP_STORE_URL;
+  }
+  return PLAY_STORE_URL;
+}
+
 export const BRAND = {
   primary: "#009688",
   primaryHover: "#00897b",

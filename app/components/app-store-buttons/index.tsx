@@ -1,9 +1,11 @@
+import { APP_STORE_URL, PLAY_STORE_URL } from "@/lib/site-config";
 import Image from "next/image";
 import { JSX } from "react";
 
 const appStoreButtons = [
   {
     id: "appstore",
+    href: APP_STORE_URL,
     icon: "/Apple.svg",
     iconAlt: "Apple App Store",
     topText: "Download on the",
@@ -11,6 +13,7 @@ const appStoreButtons = [
   },
   {
     id: "playstore",
+    href: PLAY_STORE_URL,
     icon: "/Playstore.svg",
     iconAlt: "Google Play Store",
     topText: "GET IT ON",
@@ -22,8 +25,11 @@ export const AppStoreButtons = (): JSX.Element => {
   return (
     <div className="flex flex-col sm:flex-row gap-2.5 w-full">
       {appStoreButtons.map((button) => (
-        <div
+        <a
           key={button.id}
+          href={button.href}
+          target="_blank"
+          rel="noopener noreferrer"
           className="flex flex-1 items-center justify-center gap-2 rounded-lg border border-[#dfe1e6] bg-[#0d0d12] px-3 py-2.5 text-white transition-colors hover:border-[#009688]"
         >
           <Image
@@ -37,7 +43,7 @@ export const AppStoreButtons = (): JSX.Element => {
             <span className="text-[9px] text-[#818898]">{button.topText}</span>
             <span className="text-[13px] font-semibold">{button.bottomText}</span>
           </div>
-        </div>
+        </a>
       ))}
     </div>
   );
