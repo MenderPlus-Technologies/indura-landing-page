@@ -20,7 +20,7 @@ export function CampaignCoverImage({
   const hasCoverImage = Boolean(coverImage) && !imageError;
 
   return (
-    <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#f7fffd] sm:aspect-[16/9]">
+    <div className="relative aspect-[16/10] w-full max-w-full overflow-hidden bg-[#f7fffd] sm:aspect-[16/9]">
       {hasCoverImage ? (
         <Image
           src={coverImage!}

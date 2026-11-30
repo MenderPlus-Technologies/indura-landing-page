@@ -111,19 +111,19 @@ export function CampaignDonateModal({
   }
 
   return (
-    <div className="fixed inset-0 z-[100] flex items-end sm:items-center justify-center p-4">
+    <div className="fixed inset-0 z-[100] flex items-end justify-center overflow-y-auto p-3 sm:items-center sm:p-4">
       <button
         type="button"
         aria-label="Close donation modal"
-        className="absolute inset-0 bg-black/50"
+        className="fixed inset-0 bg-black/50"
         onClick={onClose}
       />
 
-      <div className="relative w-full max-w-md rounded-2xl bg-white p-6 shadow-2xl plusJakarta">
-        <div className="mb-5 flex items-start justify-between gap-4">
-          <div>
+      <div className="relative my-auto w-full min-w-0 max-w-md rounded-2xl bg-white p-5 shadow-2xl plusJakarta sm:p-6">
+        <div className="mb-5 flex items-start justify-between gap-3">
+          <div className="min-w-0">
             <h2 className="text-xl font-bold text-[#0d0d12]">Donate</h2>
-            <p className="mt-1 text-sm text-[#666d80]">
+            <p className="mt-1 break-words text-sm text-[#666d80]">
               Support {campaign.title}
             </p>
           </div>

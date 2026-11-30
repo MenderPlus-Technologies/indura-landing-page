@@ -13,7 +13,7 @@ export function FooterLinkColumn({
   links: { name: string; href: string; external?: boolean }[];
 }): JSX.Element {
   return (
-    <div className="flex flex-col gap-3 min-w-[140px]">
+    <div className="flex min-w-0 flex-col gap-3">
       <p className="text-xs font-semibold uppercase tracking-[0.14em] text-gray-400">
         {title}
       </p>
@@ -25,21 +25,21 @@ export function FooterLinkColumn({
                 href={link.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-sm font-medium text-gray-600 hover:text-[#009688] transition-colors"
+                className="break-words text-sm font-medium text-gray-600 transition-colors hover:text-[#009688]"
               >
                 {link.name}
               </a>
             ) : getHashFromHref(link.href) ? (
               <EcosystemHashLink
                 href={link.href}
-                className="text-sm font-medium text-gray-600 hover:text-[#009688] transition-colors"
+                className="break-words text-sm font-medium text-gray-600 transition-colors hover:text-[#009688]"
               >
                 {link.name}
               </EcosystemHashLink>
             ) : (
               <Link
                 href={link.href}
-                className="text-sm font-medium text-gray-600 hover:text-[#009688] transition-colors"
+                className="break-words text-sm font-medium text-gray-600 transition-colors hover:text-[#009688]"
               >
                 {link.name}
               </Link>

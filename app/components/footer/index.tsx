@@ -14,7 +14,7 @@ export default function FooterSection() {
   return (
     <footer className="plusJakarta w-full bg-white border-t border-gray-100">
       <div className="mx-auto max-w-7xl px-4 sm:px-8 lg:px-10 xl:px-16 py-12 md:py-16">
-        <div className="grid grid-cols-1 lg:grid-cols-[2fr_1fr_1fr_1fr] gap-10 lg:gap-12">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)] lg:gap-12">
           <div className="flex flex-col gap-4 lg:max-w-[320px]">
             <Link
               href="/"
@@ -45,9 +45,9 @@ export default function FooterSection() {
         </div>
 
         <div className="mt-12 pt-8 border-t border-gray-100 flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-          <div className="flex items-center gap-1.5 text-gray-500">
-            <Copyright className="w-4 h-4 shrink-0" aria-hidden />
-            <p className="text-sm">
+          <div className="flex min-w-0 items-start gap-1.5 text-gray-500 sm:items-center">
+            <Copyright className="mt-0.5 w-4 h-4 shrink-0 sm:mt-0" aria-hidden />
+            <p className="min-w-0 break-words text-sm">
               {new Date().getFullYear()} Indura Health. All rights reserved. Abuja,
               Federal Capital Territory, Nigeria.
             </p>

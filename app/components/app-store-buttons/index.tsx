@@ -30,7 +30,7 @@ export const AppStoreButtons = (): JSX.Element => {
           href={button.href}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex flex-1 items-center justify-center gap-2 rounded-lg border border-[#dfe1e6] bg-[#0d0d12] px-3 py-2.5 text-white transition-colors hover:border-[#009688]"
+          className="flex min-w-0 flex-1 items-center justify-center gap-2 rounded-lg border border-[#dfe1e6] bg-[#0d0d12] px-3 py-2.5 text-white transition-colors hover:border-[#009688]"
         >
           <Image
             src={button.icon}

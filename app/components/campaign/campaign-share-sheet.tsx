@@ -34,7 +34,14 @@ export function CampaignShareSheet({
 
     setShareUrl(getCampaignShareUrl(campaign.id, window.location.origin));
     setCopied(false);
-  }, [campaign.id, open]);
+
+    function onKey(event: KeyboardEvent) {
+      if (event.key === "Escape") onClose();
+    }
+
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [campaign.id, open, onClose]);
 
   if (!open) return null;
 
@@ -85,17 +92,17 @@ export function CampaignShareSheet({
   }
 
   return (
-    <div className="fixed inset-0 z-[100] flex items-end sm:items-center justify-center p-4">
+    <div className="fixed inset-0 z-[100] flex items-end justify-center overflow-y-auto p-3 sm:items-center sm:p-4">
       <button
         type="button"
         aria-label="Close share dialog"
-        className="absolute inset-0 bg-black/50"
+        className="fixed inset-0 bg-black/50"
         onClick={onClose}
       />
 
-      <div className="relative w-full max-w-md rounded-2xl bg-white p-6 shadow-2xl plusJakarta">
-        <div className="mb-5 flex items-start justify-between gap-4">
-          <div>
+      <div className="relative my-auto w-full min-w-0 max-w-md rounded-2xl bg-white p-5 shadow-2xl plusJakarta sm:p-6">
+        <div className="mb-5 flex items-start justify-between gap-3">
+          <div className="min-w-0">
             <h2 className="text-xl font-bold text-[#0d0d12]">Share campaign</h2>
             <p className="mt-1 text-sm text-[#666d80]">
               Send this link so others can view and donate.
@@ -111,12 +118,12 @@ export function CampaignShareSheet({
         </div>
 
         <div className="space-y-3">
-          <div className="flex gap-2">
+          <div className="flex min-w-0 flex-col gap-2 min-[420px]:flex-row">
             <Input
               readOnly
               value={shareUrl}
               onFocus={(event) => event.target.select()}
-              className="h-11 rounded-xl border-[#dfe1e6] bg-[#fafbfc] text-sm text-[#0d0d12]"
+              className="h-11 min-w-0 rounded-xl border-[#dfe1e6] bg-[#fafbfc] text-sm text-[#0d0d12]"
             />
             <Button
               type="button"

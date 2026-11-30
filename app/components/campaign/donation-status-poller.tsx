@@ -137,7 +137,7 @@ export function DonationStatusPoller({
         )}
       </div>
 
-      <h1 className="mt-6 text-3xl font-bold text-[#0d0d12]">
+      <h1 className="mt-6 break-words text-2xl font-bold text-[#0d0d12] sm:text-3xl">
         {isSuccess
           ? "Thank you for your donation"
           : isFailed
@@ -167,7 +167,7 @@ export function DonationStatusPoller({
       ) : null}
 
       {reference ? (
-        <p className="mt-4 rounded-xl bg-white px-4 py-3 text-sm text-[#666d80] shadow-sm">
+        <p className="mt-4 max-w-full break-all rounded-xl bg-white px-4 py-3 text-sm text-[#666d80] shadow-sm">
           Donation reference:{" "}
           <span className="font-medium text-[#0d0d12]">{reference}</span>
         </p>

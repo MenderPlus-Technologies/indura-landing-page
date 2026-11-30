@@ -212,6 +212,11 @@ img[loading="lazy"] {
   position: relative;
 }
 
+.campaign-page section {
+  content-visibility: visible !important;
+  contain-intrinsic-size: none !important;
+}
+
 .ecosystem-card:target {
   transform: translateY(-5px);
   box-shadow: 0 16px 32px -8px rgba(0, 150, 136, 0.18);
