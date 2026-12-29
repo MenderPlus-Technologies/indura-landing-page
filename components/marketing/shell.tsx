@@ -6,7 +6,7 @@ import { ReactNode, useEffect, useRef, useState } from "react";
 import { APP_STORE_URL, PLAY_STORE_URL, preferredStoreUrl } from "@/lib/site-config";
 
 const WHATSAPP_CHAT =
-  "https://wa.me/2349133293575?text=Hello%20Indura%20Health%2C%20I%27d%20like%20to%20know%20more.";
+  "https://wa.me/2349129701977?text=Hello%20Indura%20Health%2C%20I%27d%20like%20to%20know%20more.";
 const LHF_COMMUNITY = "https://chat.whatsapp.com/Lsjqoob7vUrCs8COdwmu0d";
 
 const TOP_LINKS = [
@@ -199,7 +199,7 @@ export function MarketingShell({ children }: { children: ReactNode }) {
         emailed = false;
       }
       window.open(
-        `https://wa.me/2349133293575?text=${encodeURIComponent(`Hello Indura Health,\n\n${result.text}`)}`,
+        `https://wa.me/2349129701977?text=${encodeURIComponent(`Hello Indura Health,\n\n${result.text}`)}`,
         "_blank",
         "noopener",
       );

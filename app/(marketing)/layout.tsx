@@ -1,18 +1,19 @@
 import type { Metadata } from "next";
-import { MarketingShell } from "@/components/marketing/shell";
-import "../marketing.css";
+import Script from "next/script";
+import "../indura-site.css";
 
 const description =
-  "Indura Health is the financial operating system for healthcare in Africa. Save for care, pay verified providers instantly, and fund treatment you can see.";
+  "Save for care, pay verified healthcare providers and sponsor treatment across Nigeria with Indura Health.";
 
 export const metadata: Metadata = {
   title: {
-    default: "Indura Health · Healthcare within reach",
+    default: "Healthcare within reach · Indura Health",
     template: "%s",
   },
   description,
+  icons: "/assets/indura-mark.jpg",
   openGraph: {
-    title: "Indura Health · Healthcare within reach",
+    title: "Healthcare within reach · Indura Health",
     description,
     siteName: "Indura Health",
   },
@@ -23,5 +24,10 @@ export default function MarketingLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  return <MarketingShell>{children}</MarketingShell>;
+  return (
+    <>
+      {children}
+      <Script src="/design/fusion.js" strategy="afterInteractive" />
+    </>
+  );
 }

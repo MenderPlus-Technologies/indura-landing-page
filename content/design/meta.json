@@ -1,0 +1,87 @@
+{
+  "home": {
+    "title": "Healthcare within reach \u00b7 Indura Health",
+    "description": "Save for care, pay verified healthcare providers and sponsor treatment across Nigeria with Indura Health.",
+    "bodyClass": "home"
+  },
+  "platform": {
+    "title": "Platform \u00b7 Indura Health",
+    "description": "Use Indura to save for a hospital visit, accept payments at your clinic or run a sponsored health programme.",
+    "bodyClass": "platform"
+  },
+  "families": {
+    "title": "For families \u00b7 Indura Health",
+    "description": "Save a little at a time, invite loved ones to contribute and pay for care directly from your phone.",
+    "bodyClass": "families"
+  },
+  "providers": {
+    "title": "For providers \u00b7 Indura Health",
+    "description": "Join the Indura network to accept payments from health wallets and sponsored programmes. Registration is free.",
+    "bodyClass": "providers"
+  },
+  "institutions": {
+    "title": "For institutions \u00b7 Indura Health",
+    "description": "Reserve funds for the people and services your programme covers. Follow each payment from enrolment to verified care.",
+    "bodyClass": "institutions"
+  },
+  "programmes": {
+    "title": "Programmes \u00b7 Indura Health",
+    "description": "Indura connects sponsors with patients who need treatment. Hospitals receive payment once the care is verified, and sponsors can follow each outcome.",
+    "bodyClass": "programmes"
+  },
+  "impact": {
+    "title": "Impact \u00b7 Indura Health",
+    "description": "Indura\u2019s work supports six UN Sustainable Development Goals. Our focus is Target 3.8, universal health coverage and financial protection.",
+    "bodyClass": "impact"
+  },
+  "about": {
+    "title": "About us \u00b7 Indura Health",
+    "description": "Indura Health helps families in Nigeria save for medical expenses. We also work with hospitals and sponsors to fund treatment for people who cannot afford it.",
+    "bodyClass": "about"
+  },
+  "press": {
+    "title": "Press and media \u00b7 Indura Health",
+    "description": "Company facts, brand assets and background information for journalists, partners and event organisers.",
+    "bodyClass": "press"
+  },
+  "contact": {
+    "title": "Contact us \u00b7 Indura Health",
+    "description": "Have a question about your wallet, joining the provider network or funding care? Get in touch with our team in Abuja.",
+    "bodyClass": "contact"
+  },
+  "insights": {
+    "title": "Insights \u00b7 Indura Health",
+    "description": "Read the founder\u2019s stories and short explainers from Learn Health Financing.",
+    "bodyClass": "insights"
+  },
+  "learn": {
+    "title": "Learn Health Financing \u00b7 Indura Health",
+    "description": "Join a free community of health professionals, policymakers, students and funders exploring how healthcare gets paid for in Africa.",
+    "bodyClass": "learn"
+  },
+  "faq": {
+    "title": "Help centre \u00b7 Indura Health",
+    "description": "Find answers about the wallet, fees, provider payments, security and health programmes.",
+    "bodyClass": "faq"
+  },
+  "download": {
+    "title": "Get the app \u00b7 Indura Health",
+    "description": "Download Indura Health for iPhone or Android. Have your National Identification Number ready to verify your account.",
+    "bodyClass": "download"
+  },
+  "become-a-provider": {
+    "title": "Provider registration \u00b7 Indura Health",
+    "description": "Join Indura to accept wallet payments at your clinic, hospital, lab or pharmacy in Nigeria.",
+    "bodyClass": "become-a-provider"
+  },
+  "privacy": {
+    "title": "Privacy Policy \u00b7 Indura Health",
+    "description": "How Indura Health collects, uses and protects your personal data. Last updated: 6 October 2026.",
+    "bodyClass": "privacy"
+  },
+  "terms": {
+    "title": "Terms of Service \u00b7 Indura Health",
+    "description": "The terms that apply when you use Indura Health. Last updated: 6 October 2026.",
+    "bodyClass": "terms"
+  }
+}

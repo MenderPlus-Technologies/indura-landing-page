@@ -20,14 +20,14 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 const description =
-  "Indura Health is the financial operating system for healthcare in Africa. Save for care, pay verified providers instantly, and fund treatment you can see.";
+  "Save for care, pay verified healthcare providers and sponsor treatment across Nigeria with Indura Health.";
 
 export const metadata: Metadata = {
-  title: "Indura Health · Healthcare within reach",
+  title: "Healthcare within reach · Indura Health",
   description,
-  icons: "/images/img-01-fbcfb9e3.jpg",
+  icons: "/assets/indura-mark.jpg",
   openGraph: {
-    title: "Indura Health · Healthcare within reach",
+    title: "Healthcare within reach · Indura Health",
     description,
     siteName: "Indura Health",
   },
@@ -40,14 +40,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <head>
-        <script
-          dangerouslySetInnerHTML={{
-            __html:
-              'try{var t=localStorage.getItem("indura-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);if(Date.now()>Date.UTC(2026,9,15,11,0)||/[?&]after=1/.test(location.search))document.documentElement.classList.add("s1-done");}catch(e){}',
-          }}
-        />
-      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} ${plusJakarta.variable} antialiased`}
       >

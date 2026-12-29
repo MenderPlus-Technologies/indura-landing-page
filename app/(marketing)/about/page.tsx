@@ -1,12 +1,7 @@
-import type { Metadata } from "next";
-import { MarketingHtml } from "@/components/marketing/html";
+import { DesignHtml, designMetadata } from "@/components/design/html";
 
-export const metadata: Metadata = {
-  title: "Indura Health · About",
-  description:
-    "Indura Health is the financial operating system for healthcare in Africa. Save for care, pay verified providers instantly, and fund treatment you can see.",
-};
+export const metadata = designMetadata("about");
 
 export default function AboutPage() {
-  return <MarketingHtml name="about" />;
+  return <DesignHtml name="about" />;
 }
